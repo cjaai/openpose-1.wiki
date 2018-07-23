@@ -7,7 +7,7 @@ or
 2 GB for COCO model (assuming cuDNN installed).																															
 •Highly recommended: cuDNN.
 
-* 1   Clone OpenPose					
+# * 1   Clone OpenPose					
 
 git clone https://github.com/CMU-Perceptual-Computing-Lab/openpose
 
